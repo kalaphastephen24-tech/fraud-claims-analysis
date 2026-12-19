@@ -1,0 +1,5 @@
+"segment","claims","fraud_cases","fraud_rate"
+"Chess/cross-fit only",61,52,0.852
+"Major damage + chess/cross-fit",20,12,0.6
+"Major damage only",256,155,0.605
+"Neither",663,28,0.042

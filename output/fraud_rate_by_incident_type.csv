@@ -1,0 +1,5 @@
+"group","claims","fraud_rate"
+"Single Vehicle Collision",403,0.29
+"Multi-vehicle Collision",419,0.272
+"Parked Car",84,0.095
+"Vehicle Theft",94,0.085

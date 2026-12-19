@@ -1,0 +1,4 @@
+"term","Estimate","Std..Error","z.value","Pr...z..","odds_ratio"
+"(Intercept)",-2.7525,0.1949,-14.1217,0,0.064
+"major_damage",3.0282,0.2433,12.4478,0,20.66
+"high_risk_hobby",3.5245,0.3948,8.9276,0,33.938
